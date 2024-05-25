@@ -14,3 +14,5 @@
 ## 提交兼容方式
 
 如果你的方案结构满足上述约定，可以在本档留言，详说【xx参数】→【xx功能】，我们的 yaml 解析器是自己实现的，可以操控一切参数（读增删改）。
+
+https://github.com/yanhuacuo/rimetool/discussions
